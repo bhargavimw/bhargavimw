@@ -1,32 +1,23 @@
-
-
-# `~/Bhargavi MW`
-
-```console
-$ whoami
-bhargavimw
-
-$ cat focus.txt
-Physical AI
-Robotics
-Intelligent Autonomous Systems
-Machine Learning
-
-$ cat status.txt
-background : computer vision, edge inference
-learning   : the rest of the robotics stack
-location   : Bengaluru, India
-```
-
-> *Building towards intelligent machines that can perceive, reason and act in the physical world.*
-
----
-
 ## About
+# Hi, I'm Bhargavi.
 
-I'm a passionate learner with interest at the intersection of software and hardware. I enjoy tackling challenging problems and tinkering.
+I'm a Computer Science sophomore interested in building intelligent systems that bridge software and the physical world. My interests lie at the intersection of **Computer Vision, Robotics, Edge AI, and Machine Learning**, with a particular focus on taking ideas beyond experimentation and turning them into practical, deployable systems.
 
-My current direction:Physical AI- systems that interact with and perceive the real world to make a difference.
+### What I'm interested in
+
+I'm particularly drawn to Physical AI, autonomous systems, perception, and embedded intelligence. I enjoy exploring how machine learning models interact with real-world hardware, and how computational constraints shape the design of intelligent systems.
+
+### What I'm working towards
+
+I'm constantly exploring new tools, frameworks, and engineering approaches through hands-on development. Currently, I'm focusing on strengthening my foundations in robotics, computer vision, systems programming, and efficient AI deployment on edge devices, alongside agentic AI (more coming soon!)
+
+### Beyond the code
+
+I value open-source development, collaborative engineering, and learning through building. I'm interested in contributing to meaningful projects, exploring research-driven ideas, and working on problems that require more than just a software solution.
+
+### Connect
+
+Always interested in collaborating on projects involving robotics, computer vision, machine learning, and open-source engineering.
 ---
 
 ## Research interests
@@ -67,15 +58,6 @@ My current direction:Physical AI- systems that interact with and perceive the re
 
 ---
 
-## Technologies I'm exploring
-
-- **ROS 2**
-- **NVIDIA Isaac Sim and Isaac Lab**
-- **LeRobot**
-- **ExecuTorch**:
-
----
-
 ## Certifications
 
 
@@ -88,14 +70,16 @@ My current direction:Physical AI- systems that interact with and perceive the re
 **Competitions and hackathons**
 
 - **Code2Create**: Received Best Women's team award at a regional hackathon conducted by ACM RIT.
-- **Kaggle Solar Filament Segmentation Challenge 2026**: segmentation on H-alpha solar data (in progress)
 
 
 ---
 
+## Education
+CSE'29 @ Ramaiah Institute of Technology
+
 ## Contact
 
-[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square)](https://github.com/YOUR_GITHUB_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square)](https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE)
-[![Email](https://img.shields.io/badge/Email-161b22?style=flat-square)](mailto:YOUR_EMAIL)
+[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square)](https://github.com/bhargavimw)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square)](https://www.linkedin.com/in/bhargavimw)
+[![Email](https://img.shields.io/badge/Email-161b22?style=flat-square)](mailto:bhargavimw.dev@gmail.com)
 
